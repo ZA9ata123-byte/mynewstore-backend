@@ -1,0 +1,9 @@
+# This is the configuration file for Dependabot version updates
+
+version: 2
+updates:
+  # This section is for your Back-end project (PHP / Laravel)
+  - package-ecosystem: "composer"   # Tell Dependabot this is a PHP / Composer project
+    directory: "/"                # Tell Dependabot to look for the composer.json file in the main folder
+    schedule:
+      interval: "weekly"            # Check for new versions once a week
